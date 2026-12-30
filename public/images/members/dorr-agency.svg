@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 80">
+  <circle cx="32" cy="40" r="20" fill="#1D4ED8"/>
+  <path d="M24 31 H33 C39 31 43 35 43 40 C43 45 39 49 33 49 H24 Z" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="64" y="39" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#0F2942">The Dorr Agency</text>
+  <text x="65" y="56" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#2563EB">COMPARION INSURANCE</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80">
+  <rect x="8" y="18" width="44" height="44" rx="8" fill="#006A4E"/>
+  <path d="M18 44 L30 28 L42 44 M23 44 V52 H37 V44" stroke="#EAB308" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="39" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#006A4E">1st Priority</text>
+  <text x="65" y="57" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="2.4" fill="#B48309">MORTGAGE</text>
+</svg>
